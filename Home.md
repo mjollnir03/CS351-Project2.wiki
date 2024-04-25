@@ -1,6 +1,13 @@
 # Welcome to the CS351-Project2 wiki!
 
-### Link to Website : Link
-### Create Account Demo : Link
-### Shopping + View Cart Demo : Link
-### Check Out Demo : Link
+### Link to Website:
+(insert link to website here)
+
+### Create Account Demo:
+(insert required video demo here)
+
+### Shopping + View Cart Demo:
+(insert required video demo here)
+
+### Check Out Demo:
+(insert required screenshots here)
