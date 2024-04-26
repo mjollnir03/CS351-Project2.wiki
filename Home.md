@@ -4,7 +4,7 @@
 https://cs351-project2-fatfts32ca-ue.a.run.app
 
 ### Create Account Demo:
-(insert required video demo here)
+(Will link Via YouTube [Ellmaer])
 
 ### Shopping + View Cart Demo:
 (insert required video demo here)
