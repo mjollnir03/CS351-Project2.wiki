@@ -7,7 +7,7 @@ https://cs351-project2-fatfts32ca-ue.a.run.app
 https://youtu.be/jedp8LJ4p0s
 
 ### Shopping + View Cart Demo:
-(insert required video demo here)
+https://www.youtube.com/watch?v=mNwEBaL0Sjw
 
 ### Check Out Demo:
 ![image](https://github.com/mjollnir03/CS351-Project2/assets/19877423/ed7a6892-db07-45cb-acdb-e3e98bf6c85b)
