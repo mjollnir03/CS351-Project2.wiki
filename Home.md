@@ -4,7 +4,7 @@
 https://cs351-project2-fatfts32ca-ue.a.run.app
 
 ### Create Account Demo:
-https://youtu.be/wspkd-cUl3M
+https://youtu.be/jedp8LJ4p0s
 
 ### Shopping + View Cart Demo:
 (insert required video demo here)
