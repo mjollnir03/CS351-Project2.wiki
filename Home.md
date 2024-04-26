@@ -11,3 +11,7 @@ https://youtu.be/wspkd-cUl3M
 
 ### Check Out Demo:
 (insert required screenshots here)
+
+### Reference
+[1]“nodejs-shopping-cart/bin/www at master · gtsopour/nodejs-shopping-cart,” GitHub. https://github.com/gtsopour/nodejs-shopping-cart/blob/master/bin/www (accessed Apr. 26, 2024).
+‌
